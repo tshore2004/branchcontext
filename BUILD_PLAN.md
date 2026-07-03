@@ -27,7 +27,7 @@ Companion to PRD.md. This is the actionable, start-today version. Scope is froze
 
 - [x] `branchcontext show <branch>` — implemented and tested, human-readable ledger dump
 - [x] `branchcontext init` — implemented (writes `.mcp.json`), not yet tested against a real Claude Code session — do this first once you have a real git repo here
-- [ ] Start dogfooding: once `git init` is done locally, run `branchcontext init`, restart Claude Code, and have it actually call `get_handoff`/`log_handoff` on a real task in this repo
+- [x] Dogfooded successfully: Session A did a real task + called `log_handoff`, Session B (after `/clear`) called `get_handoff` and correctly reported back what the prior session did. Core loop confirmed working end to end.
 
 ## Week 2 — Docs + soft launch
 

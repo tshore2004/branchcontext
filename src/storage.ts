@@ -1,3 +1,4 @@
+// Reads and appends per-branch handoff entries to a JSONL ledger under .branchcontext/ in the repo root.
 import { execFileSync } from "node:child_process";
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";

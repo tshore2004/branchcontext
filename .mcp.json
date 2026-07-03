@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "branchcontext": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\tshor\\OneDrive\\Desktop\\Projects\\better-git\\Better-git\\dist\\server.js"
+      ]
+    }
+  }
+}
