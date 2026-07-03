@@ -1,0 +1,27 @@
+{
+  "name": "branchcontext",
+  "version": "0.1.0",
+  "description": "Git-native, branch-scoped context memory for AI coding agents — pick up exactly where the last session left off.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "branchcontext": "./dist/cli.js",
+    "branchcontext-server": "./dist/server.js"
+  },
+  "main": "./dist/server.js",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev:server": "tsx src/server.ts",
+    "dev:cli": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "tsx": "^4.16.2",
+    "@types/node": "^20.14.10"
+  }
+}

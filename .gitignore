@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+
+# NOTE: .branchcontext/ (the ledger directory) is intentionally NOT ignored.
+# The ledger is meant to be committed alongside the code it describes —
+# that's the whole point (git-native, versioned, portable without the tool).
